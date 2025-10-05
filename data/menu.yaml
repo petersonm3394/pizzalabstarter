@@ -1,6 +1,6 @@
 shop:
   name: "Blue Devil Pizza"
-  tax_rate: 0.07  # 5.5% (tweak this for the merge-conflict exercise) .07
+  tax_rate: 0.055  # 5.5% (tweak this for the merge-conflict exercise)
 sizes:
   small: 8.00
   medium: 11.00
